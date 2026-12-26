@@ -71,6 +71,7 @@ Place the PIDNet checkpoint at `Road-Segmentation/weights/model_PID_s_3_class.pt
 ## Limitations
 
 - MiDaS depth is relative and is normalized per frame, so the metric scale can drift with scene content.
+- In the [follow-up study](https://arxiv.org/abs/2507.12449), MiDaS had a distance error of 0.10 m at 3 m but 5.35 m at 15 m. Depth Anything V2 stayed at 0.37 m at 15 m, so it replaced MiDaS.
 - The ground transform assumes a flat road and a fixed camera pose.
 
 ## Citation
@@ -80,8 +81,8 @@ The follow-up work is described in [this paper](https://arxiv.org/abs/2507.12449
 ```bibtex
 @inproceedings{phan2025vision,
   title     = {Vision-based perception for autonomous vehicles in obstacle avoidance scenarios},
-  author    = {Phan, Van-Hoang-Anh and Nguyen, Chi-Tam and Duong, Minh-Thien and
-               Phan, Thanh-Danh and Doan, Trung-Au and Le, My-Ha},
+  author    = {Phan, Van-Hoang-Anh and Nguyen, Chi-Tam and Au, Doan-Trung and
+               Phan, Thanh-Danh and Duong, Minh-Thien and Le, My-Ha},
   booktitle = {IEEE International Conference on Human System Interaction (HSI)},
   year      = {2025},
   eprint    = {2507.12449},
