@@ -75,7 +75,7 @@ Place the PIDNet checkpoint at `Road-Segmentation/weights/model_PID_s_3_class.pt
 
 ## Citation
 
-The follow-up work is described in:
+The follow-up work is described in [this paper](https://arxiv.org/abs/2507.12449):
 
 ```bibtex
 @inproceedings{phan2025vision,
@@ -83,7 +83,10 @@ The follow-up work is described in:
   author    = {Phan, Van-Hoang-Anh and Nguyen, Chi-Tam and Duong, Minh-Thien and
                Phan, Thanh-Danh and Doan, Trung-Au and Le, My-Ha},
   booktitle = {IEEE International Conference on Human System Interaction (HSI)},
-  year      = {2025}
+  year      = {2025},
+  eprint    = {2507.12449},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.CV}
 }
 ```
 
